@@ -94,17 +94,6 @@
             transform: translateX(-50%);
         }
 
-        .avatar-deco {
-            position: absolute;
-            top: 10px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 120px;
-            height: 120px;
-            z-index: 3;
-            object-fit: contain;
-        }
-
         .sphere-ring {
             position: absolute;
             top: 13px;
@@ -211,67 +200,59 @@
             to { opacity: 1; transform: translateY(0); }
         }
 
-        .description {
-            font-size: 14px;
-            color: #999999;
-            line-height: 1.6;
-            text-align: center;
-            padding: 10px 5px 0 5px;
+        .about-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            padding: 20px;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
         }
 
-        .about-card {
-    background: rgba(255, 255, 255, 0.02);
-    border: 1px solid rgba(255, 255, 255, 0.04);
-    border-radius: 16px;
-    padding: 20px;
-    text-align: left;
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-}
+        .about-intro {
+            font-size: 13.5px;
+            color: #b0b0b0;
+            line-height: 1.6;
+        }
 
-.about-intro {
-    font-size: 13.5px;
-    color: #b0b0b0;
-    line-height: 1.6;
-}
+        .about-highlight {
+            color: #ffffff;
+            font-weight: 600;
+        }
 
-.about-highlight {
-    color: #ffffff;
-    font-weight: 600;
-}
+        .about-skills-title {
+            font-size: 10px;
+            font-weight: 700;
+            color: #555555;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
 
-.about-skills-title {
-    font-size: 10px;
-    font-weight: 700;
-    color: #555555;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-}
+        .skills-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
 
-.skills-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-}
+        .skill-pill {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #d0d0d0;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 5px 10px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
 
-.skill-pill {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    color: #d0d0d0;
-    font-size: 11px;
-    font-weight: 600;
-    padding: 5px 10px;
-    border-radius: 8px;
-    transition: all 0.2s ease;
-}
-
-.skill-pill:hover {
-    background: rgba(255, 255, 255, 0.12);
-    color: #ffffff;
-    border-color: rgba(255, 255, 255, 0.2);
-    transform: translateY(-1px);
-}
+        .skill-pill:hover {
+            background: rgba(255, 255, 255, 0.12);
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-1px);
+        }
 
         .project-item {
             background: #0e0e0e;
@@ -340,45 +321,6 @@
             margin-top: 10px;
             color: #cccccc;
             letter-spacing: 0.5px;
-        }
-
-        .socials-container {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .social-btn {
-            width: 100%;
-            padding: 14px;
-            border-radius: 12px;
-            font-weight: 700;
-            font-size: 13px;
-            letter-spacing: 0.5px;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            text-align: center;
-        }
-
-        .social-btn.primary {
-            background-color: #ffffff;
-            color: #000000;
-        }
-
-        .social-btn.primary:hover {
-            background-color: #e5e5e5;
-        }
-
-        .social-btn:not(.primary) {
-            background-color: #0d0d0d;
-            color: #ffffff;
-            border: 1px solid rgba(255, 255, 255, 0.04);
-        }
-
-        .social-btn:not(.primary):hover {
-            background-color: #121212;
-            border-color: rgba(255, 255, 255, 0.12);
         }
 
         .footer-text {
@@ -583,7 +525,7 @@
     <main class="profile-card">
         <div class="avatar-container">
             <div class="sphere-ring"></div>
-           
+            
             <img src="https://i.ibb.co/0RcdmdSg/image-1-modified-1.png" alt="Nexusflar Avatar" class="avatar-img">
         </div>
 
@@ -593,7 +535,6 @@
         <div class="tab-menu">
             <button class="tab-btn active" onclick="switchTab(event, 'about')">ABOUT</button>
             <button class="tab-btn" onclick="switchTab(event, 'projects')">PROJECTS</button>
-            <button class="tab-btn" onclick="switchTab(event, 'socials')">SOCIALS</button>
         </div>
 
         <div class="window-frame">
@@ -651,16 +592,6 @@
                     </div>
                 </div>
 
-               
-                
-            </div>
-
-            <div id="socials" class="tab-content">
-                <div class="socials-container">
-                    <a href="https://www.roblox.com/communities/411319052/NEX-INC" target="_blank" class="social-btn primary">ROBLOX GROUP</a>
-                    <a href="https://discord.gg/4VREEtpUPy" target="_blank" class="social-btn">DISCORD SERVER</a>
-                    <a href="https://www.youtube.com/@Nexuxflar" target="_blank" class="social-btn">YOUTUBE CHANNEL</a>
-                </div>
             </div>
 
         </div>
@@ -807,8 +738,6 @@
     
 </div>
 </div>
-
-    
 
     <script>
         function switchTab(event, tabId) {
